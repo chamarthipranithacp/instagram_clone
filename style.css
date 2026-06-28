@@ -1,0 +1,421 @@
+/* ==========================
+   Google Font
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fafafa;
+    color:#262626;
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+.navbar{
+    width:100%;
+    background:#fff;
+    border-bottom:1px solid #dbdbdb;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 8%;
+}
+
+.logo h2{
+    font-size:28px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#262626;
+    font-size:15px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#0095f6;
+}
+
+/* ==========================
+   Main Container
+========================== */
+
+.container{
+    max-width:1100px;
+    margin:50px auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+/* ==========================
+   Phone Preview
+========================== */
+
+.phone-section{
+    display:flex;
+    justify-content:center;
+}
+
+.phone{
+    width:300px;
+    height:600px;
+
+    background:#000;
+    border-radius:40px;
+
+    padding:12px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.screen{
+    width:100%;
+    height:100%;
+
+    background:#fff;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.screen img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    animation:fade 5s infinite;
+}
+
+@keyframes fade{
+
+0%{
+opacity:1;
+}
+
+50%{
+opacity:.8;
+}
+
+100%{
+opacity:1;
+}
+
+}
+
+/* ==========================
+   Login Section
+========================== */
+
+.login-section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.login-box{
+    width:360px;
+
+    background:#fff;
+
+    border:1px solid #dbdbdb;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.insta-title{
+    font-size:42px;
+    margin-bottom:35px;
+}
+
+.login-box form{
+    width:100%;
+}
+
+.login-box input{
+
+    width:100%;
+
+    margin-bottom:8px;
+
+    padding:12px;
+
+    border:1px solid #dbdbdb;
+
+    background:#fafafa;
+
+    border-radius:4px;
+
+    outline:none;
+}
+
+.login-box input:focus{
+
+    border-color:#999;
+}
+
+/* ==========================
+   Button
+========================== */
+
+.login-box button{
+
+    width:100%;
+
+    padding:11px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#0095f6;
+
+    color:#fff;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    margin-top:12px;
+
+    transition:.3s;
+}
+
+.login-box button:hover{
+
+    background:#1877f2;
+
+    transform:scale(1.03);
+}
+
+/* ==========================
+   Divider
+========================== */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    width:100%;
+
+    margin:25px 0;
+}
+
+.divider span{
+
+    flex:1;
+
+    height:1px;
+
+    background:#dbdbdb;
+}
+
+.divider p{
+
+    margin:0 12px;
+
+    color:#8e8e8e;
+
+    font-size:14px;
+}
+
+/* ==========================
+   Links
+========================== */
+
+.facebook{
+
+    color:#385185;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+    transition:.3s;
+}
+
+.facebook:hover{
+
+    color:#1877f2;
+}
+
+.forgot{
+
+    text-decoration:none;
+
+    color:#00376b;
+
+    font-size:13px;
+}
+
+.forgot:hover{
+
+    text-decoration:underline;
+}
+
+/* ==========================
+   Signup
+========================== */
+
+.signup-box{
+
+    width:360px;
+
+    background:#fff;
+
+    border:1px solid #dbdbdb;
+
+    margin-top:15px;
+
+    padding:22px;
+
+    text-align:center;
+}
+
+.signup-box a{
+
+    text-decoration:none;
+
+    color:#0095f6;
+
+    font-weight:600;
+}
+
+.signup-box a:hover{
+
+    text-decoration:underline;
+}
+
+/* ==========================
+   Download
+========================== */
+
+.download{
+
+    margin-top:25px;
+
+    text-align:center;
+}
+
+.download p{
+
+    margin-bottom:15px;
+}
+
+.stores{
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+}
+
+.stores img{
+
+    width:145px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.stores img:hover{
+
+    transform:scale(1.05);
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+
+    margin-top:70px;
+
+    padding:30px;
+
+    text-align:center;
+}
+
+.footer-links{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:20px;
+}
+
+.footer-links a{
+
+    text-decoration:none;
+
+    color:#8e8e8e;
+
+    font-size:13px;
+
+    transition:.3s;
+}
+
+.footer-links a:hover{
+
+    color:#262626;
+}
+
+.copyright{
+
+    color:#8e8e8e;
+
+    font-size:13px;
+}
+
+/* ==========================
+   Hover Effects
+========================== */
+
+.phone:hover{
+
+    transform:translateY(-5px);
+
+    transition:.4s;
+}
+
+.login-box{
+
+    transition:.4s;
+}
+
+.login-box:hover{
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
